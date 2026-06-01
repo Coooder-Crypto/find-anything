@@ -1,0 +1,20 @@
+{
+  "name": "find-anything",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "analyze:audio": "node scripts/analyze-audio.mjs",
+    "batch:analyze-audio": "node scripts/batch-analyze-audio.mjs",
+    "batch:analyze-audio:local": "node scripts/batch-analyze-audio.mjs --precheck-provider local-faster-whisper",
+    "batch:dialogue-audio": "node scripts/batch-dialogue-audio.mjs",
+    "batch:transcribe-audio": "node scripts/batch-transcribe-audio.mjs",
+    "batch:transcribe-local": "node scripts/batch-transcribe-audio.mjs --provider local-faster-whisper",
+    "collect:site": "node scripts/collect-site.mjs",
+    "doctor:gpu": "python3 scripts/doctor-gpu.py",
+    "extract:dialogue-audio": "node scripts/extract-dialogue-audio.mjs",
+    "transcribe:audio": "node scripts/transcribe-audio.mjs",
+    "transcribe:local": "node scripts/transcribe-audio.mjs --provider local-faster-whisper",
+    "probe:streams": "node scripts/probe-streams.mjs"
+  }
+}
